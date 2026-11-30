@@ -1,5 +1,5 @@
 const PREDICTION_DATA = {
-    "last_updated": "2026-11-29 05:24:27 UTC",
+    "last_updated": "2026-11-30 05:57:50 UTC",
     "labels": [
         "2026-07-10",
         "2026-07-13",
